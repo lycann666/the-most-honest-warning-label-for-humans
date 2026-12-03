@@ -1,0 +1,20 @@
+Build make.fun entry — The Most Honest Warning Label for Humans (deadline 21:20 WIB hari ini). Kerja mandiri, jangan tanya apa pun. JANGAN pakai Simular Box. JANGAN pakai Freemodel. JANGAN posting ke X. JANGAN push repo dan JANGAN submit (repo belum dibuat — parent buat via browser paralel; kamu hanya build + bundle + check).
+
+KONTEKS:
+- Slug: u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6. Judul: The Most Honest Warning Label for Humans. GRATIS, $2,50 Top 5 (1st $1). Sponsor UNVERIFIED.
+- Deadline: 3 Des 21:20 WIB (R1 07:17 + R2 14:18 sudah lewat — masuk ronde final). Status LIVE terverifikasi: open, acceptingSubmissions=true, entryFeeUsd=null, 2928 submission.
+- BUILD-BRIEF (baca dulu): ~/workspace/makefun/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6-BUILD-BRIEF.md
+- Skill: ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md (baca dulu).
+- Kit (sudah diekstrak): ~/workspace/makefun/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6-kit/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6-kit/ — CLI di .../cli/makefun.mjs, RULES.txt di root kit. Baca RULES.txt lengkap (kriteria judge + gate) SEBELUM menulis kode.
+- Build dir BARU: ~/workspace/makefun/the-most-honest-warning-label-for-humans/ . Repo GitHub nanti: lycann666/the-most-honest-warning-label-for-humans.
+
+ENTRY (pemenang pairwise 25/25, sudah lolos gate — JANGAN ubah):
+"WARNING: Procrastinates by cleaning, organises by buying boxes, and relaxes by worrying."
+(12 kata; gate entry.txt UTF-8, satu kalimat, plain text, ≤25 kata, tanpa notes/formatting. Entry TIDAK boleh byte-identik dengan 3 fixed texts kit.)
+
+LANGKAH:
+1. Tulis main.py (program Python yang menulis baris di atas persis ke /output/entry.txt) + README.md + LICENSE (MIT) + .gitignore + .makefun/owner.json + prompt.txt, SEMUA di dalam sesi rekaman ini. Tulis → uji → revisi main.py (MINIMAL 2 pesan tulis/edit) supaya thinking_revised lolos. Jalankan main.py lokal, verifikasi /output/entry.txt berisi persis baris di atas.
+2. README wajib berisi 3 baris badge live (sesuaikan slug + repo) + deskripsi satu kalimat + "## Run it" (python3 main.py) + footer make.fun.
+3. Grade-local vs house anchors (dev trial kit) — catat dev rate.
+4. Bundle dengan kit CLI (node <kit>/cli/makefun.mjs bundle ...) lalu jalankan bundle check. Bila check gagal HANYA di thinking_priced: query agent.agent_message_token_usage via muse.db, tulis usage jsonl, lalu re-bundle dengan --muse-usage + --no-discover. Bila gagal di reproduces (<30%), rebuild fresh dari kit — jangan patch.
+5. JANGAN push repo, JANGAN submit.
